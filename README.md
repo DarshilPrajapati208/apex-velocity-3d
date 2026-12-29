@@ -146,7 +146,7 @@ For a new deployment, review the project's Cloudflare build configuration and th
 
 **Darshil K Prajapati**
 
-- GitHub: [@Darshilking208](https://github.com/Darshilking208)
+- GitHub: [@Darshilking208](https://github.com/DarshilPrajapati208)
 - Repository: [APEX VELOCITY — V2](https://github.com/Darshilking208/apex-velocity-3d)
 - Previous version: [Apex Circuit 3D — V1](https://github.com/Darshilking208/apex-circuit-3d)
 
