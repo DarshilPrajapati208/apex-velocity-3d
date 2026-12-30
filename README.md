@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://apex-velocity-3d.darshillprajapati97.workers.dev"><strong>🌐 PLAY APEX VELOCITY</strong></a>
   &nbsp; • &nbsp;
-  <a href="https://github.com/Darshilking208/apex-velocity-3d"><strong>📦 SOURCE CODE</strong></a>
+  <a href="https://github.com/DarshilPrajapati208/apex-velocity-3d"><strong>📦 SOURCE CODE</strong></a>
 </p>
 
 **A 3D arcade racing game set on a high-speed twilight circuit, powered by Three.js, React, TypeScript and Tailwind CSS.**
@@ -16,8 +16,8 @@
 
 | Version | Game | Description | Links |
 |---|---|---|---|
-| **V1** | **Apex Circuit 3D** | Original 3D circuit racing game | [Play V1](https://apex-circuit-3d.darshillprajapati97.workers.dev) · [GitHub](https://github.com/Darshilking208/apex-circuit-3d) |
-| **V2** | **APEX VELOCITY** | Second game in the APEX racing series | [Play V2](https://apex-velocity-3d.darshillprajapati97.workers.dev) · [GitHub](https://github.com/Darshilking208/apex-velocity-3d) |
+| **V1** | **Apex Circuit 3D** | Original 3D circuit racing game | [Play V1](https://apex-circuit-3d.darshillprajapati97.workers.dev) · [GitHub](https://github.com/DarshilPrajapati208/apex-circuit-3d) |
+| **V2** | **APEX VELOCITY** | Second game in the APEX racing series | [Play V2](https://apex-velocity-3d.darshillprajapati97.workers.dev) · [GitHub](https://github.com/DarshilPrajapati208/apex-velocity-3d) |
 
 Each version has its own repository, implementation and live deployment. **APEX VELOCITY is V2; Apex Circuit 3D remains the original V1 project.**
 
@@ -146,9 +146,9 @@ For a new deployment, review the project's Cloudflare build configuration and th
 
 **Darshil K Prajapati**
 
-- GitHub: [@Darshilking208](https://github.com/DarshilPrajapati208)
-- Repository: [APEX VELOCITY — V2](https://github.com/Darshilking208/apex-velocity-3d)
-- Previous version: [Apex Circuit 3D — V1](https://github.com/Darshilking208/apex-circuit-3d)
+- GitHub: [@DarshilPrajapati208](https://github.com/DarshilPrajapati208)
+- Repository: [APEX VELOCITY — V2](https://github.com/DarshilPrajapati208/apex-velocity-3d)
+- Previous version: [Apex Circuit 3D — V1](https://github.com/DarshilPrajapati208/apex-circuit-3d)
 
 ## 📄 License
 
